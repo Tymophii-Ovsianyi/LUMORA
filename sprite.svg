@@ -1,0 +1,52 @@
+<!-- симбол-файл з іконами -->
+
+
+<svg aria-hidden="true" style="position: absolute; width: 0; height: 0; overflow: hidden;" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs>
+
+<!-- fab іконка -->
+
+<symbol id="icon-diamonds" viewBox="0 0 32 32">
+<path d="M16 0l-10 16 10 16 10-16z"></path>
+<path d="M16 0l-10 16 10 16 10-16z"></path>
+</symbol>
+
+<!-- іконка для суртування -->
+<symbol id="icon-sort" viewBox="0 0 32 32">
+<path stroke-linejoin="miter" stroke-linecap="round" stroke-miterlimit="4" stroke-width="1.92" d="M3.864 9.032l23.040-0.062"></path>
+<path stroke-linejoin="miter" stroke-linecap="round" stroke-miterlimit="4" stroke-width="1.92" d="M3.881 15.432l15.36-0.041"></path>
+<path stroke-linejoin="miter" stroke-linecap="round" stroke-miterlimit="4" stroke-width="1.92" d="M3.898 21.832l5.12-0.014"></path>
+</symbol>
+
+
+
+<!-- іконка для пошуку -->
+<symbol id="icon-search" viewBox="0 0 32 32">
+<path stroke-linejoin="round" stroke-linecap="round" stroke-miterlimit="4" stroke-width="1.92" d="M24.358 14.097c0.015 5.655-4.557 10.252-10.212 10.267s-10.252-4.557-10.268-10.212c-0.015-5.655 4.557-10.252 10.212-10.267s10.252 4.557 10.268 10.213z"></path>
+<path stroke-linejoin="round" stroke-linecap="round" stroke-miterlimit="4" stroke-width="1.92" d="M26.952 26.89l-5.583-5.553"></path>
+</symbol>
+
+
+
+<!-- іконка корзини -->
+<symbol id="icon-bag-2" viewBox="0 0 32 32">
+<path stroke-linejoin="round" stroke-linecap="round" stroke-miterlimit="10" stroke-width="1.92" d="M9.626 9.874l-0.003-1.242c-0.008-2.88 2.301-5.715 5.181-5.992 3.43-0.342 6.33 2.351 6.339 5.717l0.005 1.766"></path>
+<path stroke-linejoin="round" stroke-linecap="round" stroke-miterlimit="10" stroke-width="1.92" d="M11.596 28.211l7.68-0.021c5.146-0.014 6.062-2.077 6.324-4.587l0.939-7.683c0.337-3.124-0.566-5.669-6.031-5.654l-10.24 0.027c-5.466 0.015-6.355 2.564-6.001 5.687l0.981 7.677c0.276 2.508 1.203 4.566 6.348 4.553z"></path>
+<path stroke-linejoin="round" stroke-linecap="round" stroke-miterlimit="4" stroke-width="2.56" d="M19.875 15.389h0.012"></path>
+<path stroke-linejoin="round" stroke-linecap="round" stroke-miterlimit="4" stroke-width="2.56" d="M10.914 15.413h0.011"></path>
+</symbol>
+
+
+<!--стрілка в ліво стрілка в право      -->
+
+<symbol id="btn-rite" viewBox="0 0 24 24">
+<path d="M9.984 17.016v-10.031l5.016 5.016z"></path>
+</symbol>
+
+
+<symbol id="btn-left" viewBox="0 0 24 24">
+<path d="M14.016 6.984v10.031l-5.016-5.016z"></path>
+</symbol>
+
+</defs>
+</svg>
